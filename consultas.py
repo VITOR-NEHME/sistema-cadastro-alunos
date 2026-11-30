@@ -1,3 +1,5 @@
+from dados import alunos
+
 def listar_alunos():
     if len(alunos) == 0:
         print("Nenhum aluno cadastrado!")
