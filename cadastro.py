@@ -20,4 +20,4 @@ def cadastrar_aluno():
 
     alunos.append(aluno)
 
-    print("Aluno cadastrado com sucesso!")
+    print("Aluno cadastrado com sucesso! 65456456465456456456")
